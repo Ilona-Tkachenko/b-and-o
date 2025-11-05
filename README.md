@@ -1,25 +1,20 @@
-# Landing Page
+- A landing page developed for the presentation of Bang & Olufsen products. The project includes:
+  A home screen with a focus on one of the company's main products and a slogan that conveys the brand's values. Further down, there are recommended products with their name, price and short description. Product categories have also been added for easy navigation and search.
+  A contact form that allows customers to leave a message or get advice. The site is adapted for different devices to make it more convenient to use both on computers and mobile devices.
 
-> ❗❗ You will complete this task in the **Landing** topic.
-> Now just choose a design and do the parts from the videos.
-> Note: in the first task of this topic you will find 4 examples of landing pages. Choose **only one** of them and create your page.
+- The following technologies were used in the project development process:
+  HTML - to create the semantic structure of the page and the BEM methodology for code clarity.
+  SCSS - for styling and using advanced CSS features such as variables, nesting, mixins, and imports. Also, CSS itself.
+  Responsive design - implemented using media queries in SCSS to ensure correct display on different screen formats.
+  Figma - to collect information and ensure visual consistency.
 
-Choose a design for your landing page:
-
-- [MET landing](https://www.figma.com/file/lSR1m42L9YwzQwzzxKwHpw/THE-MET)
-- [MYBIKE landing](https://www.figma.com/file/NZQAIydtHo5QkINyGLHNcq/BIKE-New-Version?node-id=0%3A1)
+- [DEMO LINK](https://Ilona-Tkachenko.github.io/b-and-o/).
 - [B&O](https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6817-212&t=ZTV6Gl8NzaWkJ4FK-0)
-- [Nothing](https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6802-139&t=L7eKz5YKLN0m5WxR-0)
 
-Follow the videos in this and next lessons to implement the page block by block:
-
-- Here is [the design from the video](https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6703-88&t=L7eKz5YKLN0m5WxR-0) (❗❗ DO NOT implement this design ❗❗ choose one of the options above ❗❗ ☝️)
-- Start writing styles in the `main.scss` file. It is be explained in the `Sass` lesson.
-- **DON'T** try to do it `Pixel Perfect` - implement it the most `simple` way so it looks similar.
-- When done check yourself using the [CHECKLIST](./checklist.md) when finished.
-- Deploy and create a Pull Request with a [DEMO LINK](https://Ilona-Tkachenko.github.io/layout_landing-page/).
-
-# Tips & Hints
-
-- Check `background-image: url()` to be relative to the `main.scss`. So should start with `../images`.
-- If some points from the checklist are not relevant to your design, just skip it.
+- Instructions for launching the project:
+  If you have Node.js installed, you can start the server via npm start:
+  Run Fork repo.
+  Clone the repository (git clone [link on your repo]).
+  Install the necessary dependencies (npm install)
+  Start the local server (npm start)
+  The site will be available at http://localhost:8080/ (or another port specified in the configuration).
